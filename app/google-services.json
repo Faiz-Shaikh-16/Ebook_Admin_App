@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "439842160102",
+    "firebase_url": "https://ebookb3-59f97-default-rtdb.firebaseio.com",
+    "project_id": "ebookb3-59f97",
+    "storage_bucket": "ebookb3-59f97.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:439842160102:android:3e4c5cf661b84cf9d66a27",
+        "android_client_info": {
+          "package_name": "com.example.ebookadminb3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWa76cp7g5raEoZM6wN3sRY60oE-75RLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:439842160102:android:bf562cd3c769e055d66a27",
+        "android_client_info": {
+          "package_name": "com.example.ebookb3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWa76cp7g5raEoZM6wN3sRY60oE-75RLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
